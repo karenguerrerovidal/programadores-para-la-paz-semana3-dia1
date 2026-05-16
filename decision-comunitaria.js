@@ -1,8 +1,8 @@
-const propuesta = "Mejorar la comunicación del barrio"
+const propuesta = "darle confianza a nuestra comunidad"
 let tieneLenguajeClaro = true
 let pideDatosNecesarios = true
 
-console.log("Revisión de propuesta comunitaria")
+console.log("verificar que la propuesta sea etica y responsable")
 console.log("Propuesta:", propuesta)
 
 if (tieneLenguajeClaro === true && pideDatosNecesarios === true) {
