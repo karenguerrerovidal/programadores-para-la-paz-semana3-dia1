@@ -2,7 +2,7 @@ Bitácora de comando – Semana 3 Día 1
 
 Nombre del estudiante:karen Patricia 
 Fecha:16/05/2026
-Nombre de la rama:karen guerrero vi
+Nombre de la rama:karen guerrero vidal
 
 Comando nuevo del día:git push 
 node archivo.js
